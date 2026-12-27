@@ -4,7 +4,7 @@
 
 This project investigates factors associated with home insurance premiums and explores how policy, property, customer, and payment characteristics relate to observed annual premium values. The work is organised around data understanding, data-quality assessment, feature investigation, cleaning, subsetting, and exploratory analysis.
 
-The project materials include two development stages: **Part 1** (data wrangling and initial subsetting) and **Part 2** (the extended analysis, including exploratory premium comparisons and visualisations). Comp4 is retained as the primary extended analysis; Comp3 is retained to show earlier development and validation work.
+The project materials include two development stages: **Part 1** (data wrangling and initial subsetting) and **Part 2** (the extended analysis, including exploratory premium comparisons and visualisations). Part 2 is retained as the primary extended analysis; Part 1 is retained to show earlier development and validation work.
 
 ## Research objective
 
