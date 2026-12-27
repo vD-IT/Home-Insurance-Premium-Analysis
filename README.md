@@ -56,4 +56,4 @@ The dataset used in this project is dummy/synthetic data intended solely for edu
 
 ## Project status
 
-The source workbook and Comp3/Comp4 analysis materials are prepared in the companion project archive. This repository's README and dependency file have been published. See the repository upload notes in the project package for the remaining bulk-file transfer step.
+The source workbook and Part 1/Part 2 analysis materials are prepared in the companion project archive. This repository's README and dependency file have been published. See the repository upload notes in the project package for the remaining bulk-file transfer step.
